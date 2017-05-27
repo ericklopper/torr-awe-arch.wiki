@@ -1,0 +1,1 @@
+Certain laptops, like the Dell Latitude e6530, uses NVidia Optimus 3D systems. This needs to be disabled in the BIOS for the Linux NVidia drivers to function properly.
